@@ -9,75 +9,81 @@
     tools:context=".ElectricalSuperintentDB">
 
     <Button
+        android:id="@+id/updateS"
+        android:layout_width="330dp"
+        android:layout_height="50dp"
+        android:backgroundTint="@color/yellow"
+        android:text="Update Current State"
+        android:textColor="@color/black"
+        app:cornerRadius="5dp"
+        android:shadowColor="@color/darkyellow"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.493"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.372" />
+
+    <Button
         android:id="@+id/updateSI"
-        android:layout_width="320dp"
-        android:layout_height="40dp"
+        android:layout_width="330dp"
+        android:layout_height="50dp"
         android:backgroundTint="@color/yellow"
         android:text="View Report"
         android:textColor="@color/black"
+        app:cornerRadius="5dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintHorizontal_bias="0.493"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.335" />
+        app:layout_constraintVertical_bias="0.293" />
 
     <Button
         android:id="@+id/navigation1"
-        android:layout_width="320dp"
-        android:layout_height="40dp"
+        android:layout_width="330dp"
+        android:layout_height="50dp"
         android:backgroundTint="@color/yellow"
         android:shadowRadius="@integer/material_motion_duration_long_1"
         android:text="Add Report"
         android:textColor="@color/black"
+        app:cornerRadius="5dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintHorizontal_bias="0.493"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.261" />
-
-    <Button
-        android:id="@+id/viewUsers"
-        android:layout_width="320dp"
-        android:layout_height="40dp"
-        android:backgroundTint="@color/yellow"
-        android:text="View Employees"
-        android:textColor="@color/black"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.494"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.497" />
+        app:layout_constraintVertical_bias="0.22" />
 
     <Button
         android:id="@+id/viewTable"
-        android:layout_width="320dp"
-        android:layout_height="40dp"
+        android:layout_width="330dp"
+        android:layout_height="50dp"
         android:backgroundTint="@color/yellow"
         android:text="View Report Summary"
         android:textColor="@color/black"
+        app:cornerRadius="5dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintHorizontal_bias="0.493"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.581" />
+        app:layout_constraintVertical_bias="0.54" />
 
     <Button
-        android:id="@+id/updateS"
-        android:layout_width="320dp"
-        android:layout_height="40dp"
+        android:id="@+id/viewUsers"
+        android:layout_width="330dp"
+        android:layout_height="50dp"
         android:backgroundTint="@color/yellow"
-        android:text="Update Current State"
+        android:text="View Employees"
         android:textColor="@color/black"
+        app:cornerRadius="5dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintHorizontal_bias="0.493"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.413" />
+        app:layout_constraintVertical_bias="0.456" />
 
     <TextView
         android:id="@+id/textView3"
@@ -94,18 +100,18 @@
 
     <Button
         android:id="@+id/goToProfileS"
-        android:layout_width="84dp"
-        android:layout_height="86dp"
-        android:text="Profile"
-        android:textSize="12dp"
+        android:layout_width="109dp"
+        android:layout_height="51dp"
         android:backgroundTint="@color/black"
+        android:text="Profile"
         android:textColor="@color/yellow"
+        android:textSize="15dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.932"
+        app:layout_constraintHorizontal_bias="0.943"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.072" />
+        app:layout_constraintVertical_bias="0.104" />
 
     <TextView
         android:id="@+id/textView5"

@@ -95,7 +95,7 @@ public class ConsumerCoordinator extends AppCompatActivity implements SensorEven
         users.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Intent intentname = new Intent(ConsumerCoordinator.this, user_table.class);
+                Intent intentname = new Intent(ConsumerCoordinator.this, sensorActivity.class);
                 intentname.putExtra("email", receivedRole);
                 startActivity(intentname);
             }
